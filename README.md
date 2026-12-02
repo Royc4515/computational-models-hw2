@@ -39,6 +39,10 @@ Data: `data/HW2_q2_data.csv` – columns `x2`, `y2`, N = 60.
 
 Degree 1 under-fits, degree 9 over-fits, and degree 3 is preferred by cross-validation, AIC and BIC.
 
+## Oral exam prep
+
+[`docs/oral_exam_prep.md`](docs/oral_exam_prep.md) holds about 55 likely examiner questions on Q1-Q3, ranked by likelihood, with answers folded so you can answer out loud first. Every number in it was checked against the data. To run a mock exam, install the skill in [`tools/oral-exam-prep/`](tools/oral-exam-prep/README.md) and run `/oral-exam-prep סימולציה`.
+
 ## Repository layout
 
 | Path | Contents |
@@ -46,3 +50,5 @@ Degree 1 under-fits, degree 9 over-fits, and degree 3 is preferred by cross-vali
 | `docs/HW2.pdf` | Assignment instructions |
 | `data/` | `HW2_q1_data.csv` (Q1), `HW2_q2_data.csv` (Q2 & Q3) |
 | `notebooks/` | `HW2_Q1.ipynb` (Q1), `HW2_Q2_Q3.ipynb` (Q2 & Q3) |
+| `docs/oral_exam_prep.md` | Oral-exam prep: ranked question bank with hidden answers, for all three questions |
+| `tools/oral-exam-prep/` | Reusable Claude skill that builds such a bank and runs mock oral exams for any assignment |
