@@ -2,7 +2,7 @@
 
 A Claude skill that prepares for an oral exam (including an AI-run oral exam) on a submitted assignment. Give it the assignment and the submission. It predicts the examiner's questions, writes a question bank ranked by likelihood and difficulty, with hidden answers and each question tied to a line in the submitted code, and runs a mock exam.
 
-The mock exam copies the AI oral-exam format: 3 questions of about 7 minutes each, adaptive (the next question gets harder, easier or stays the same depending on the last answer), Hebrew or English with switching, and each question shown next to the code excerpt it refers to. It ends with a score and a weak-spots report.
+The mock exam copies the AI oral-exam format: 3 questions in a row, about 7 minutes and one typed answer each with no follow-ups, adaptive (the next question gets harder, easier or stays the same depending on the last answer), Hebrew or English with switching, and each question shown next to the code excerpt it refers to. It ends with a score and a weak-spots report.
 
 The instructions are in Hebrew (`SKILL.md`). Exam questions are asked in the exam's language.
 

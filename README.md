@@ -41,7 +41,7 @@ Degree 1 under-fits, degree 9 over-fits, and degree 3 is preferred by cross-vali
 
 ## Oral exam prep
 
-[`docs/oral_exam_prep.md`](docs/oral_exam_prep.md) holds about 55 likely examiner questions on Q1-Q3, ranked by likelihood and difficulty level, each tied to the notebook line it asks about, with answers folded so you can answer out loud first. An exam map at the top gives an opening question per topic at each level, in Hebrew and English. Every number in it was checked against the data. To run a mock exam, install the skill in [`tools/oral-exam-prep/`](tools/oral-exam-prep/README.md) and run `/oral-exam-prep סימולציה`.
+[`docs/oral_exam_prep.md`](docs/oral_exam_prep.md) holds about 55 likely examiner questions on Q1-Q3, ranked by likelihood and difficulty level, each tied to the notebook line it asks about, with answers folded so you can write your own answer first. An exam map at the top gives an opening question per topic at each level, in Hebrew and English. Every number in it was checked against the data. To run a mock exam, install the skill in [`tools/oral-exam-prep/`](tools/oral-exam-prep/README.md) and run `/oral-exam-prep סימולציה`.
 
 ## Repository layout
 
