@@ -12,7 +12,7 @@ The instructions are in Hebrew (`SKILL.md`). Exam questions are asked in the exa
 |---|---|
 | `SKILL.md` | The procedure: modes, collecting materials, analysis, verification, bank, simulation |
 | `reference/question-taxonomy.md` | The 10 question types oral examiners use and how to rank how likely each one is |
-| `reference/examiner-protocol.md` | Mock-exam rules: follow-up ladder, rubric, end report, practice log |
+| `reference/examiner-protocol.md` | Mock-exam rules: exam format, difficulty levels and adaptivity, rubric for written answers, end report, practice log |
 | `reference/bank-template.md` | Output format of the question bank |
 
 ## Install once, use for every assignment
